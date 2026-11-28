@@ -7,7 +7,14 @@ C++ · Python · TypeScript · JavaScript · Rust
 
 I contribute to open-source projects through bug investigation, code changes, regression-test development, and CI troubleshooting. My work spans C++, Python, TypeScript, JavaScript, and Rust, with interests in backend systems, developer tooling, blockchain infrastructure, and AI/ML systems.
 
-### Technical Focus
+### Recently Merged Contributions — November 2026
+
+- **[drydocs/meridian #1484](https://github.com/drydocs/meridian/pull/1484)** — Added dependency-aware API health checks, separating process liveness from dependency readiness and checking Soroban RPC, Upstash Redis, snapshot storage, and build metadata. **Merged 27 November 2026.**
+- **[Tenstorrent/tt-metal #59152](https://github.com/tenstorrent/tt-metal/pull/59152)** — Fixed broadcasted left-hand gradient handling in tensor addition for `TensorPtr + ttnn::Tensor` and `TensorPtr + AutocastTensor`, with regression tests for both overloads. **Merged 18 November 2026.**
+
+These contributions demonstrate work across backend API reliability and C++/AI infrastructure, including targeted regression coverage.
+
+## Technical Focus
 - **C++ and systems engineering:** Debugging implementation defects and developing targeted regression tests.
 - **Testing and reliability:** Investigating CI failures, validating test assumptions, and improving confidence in code changes.
 - **Backend development:** APIs, authentication, and application reliability.

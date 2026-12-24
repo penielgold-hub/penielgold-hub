@@ -11,6 +11,11 @@ I contribute to open-source projects through bug investigation, code changes, re
 
 - **[blocksmith-forge/blocksmith-forge-contracts #282](https://github.com/blocksmith-forge/blocksmith-forge-contracts/pull/282)** — Prepared the Stellar/Soroban Testnet deployment and interaction evidence workflow. Improved deployment and interaction scripts, safety checks, verification tooling, and regression tests. **Merged 23 December 2026.** This contribution prepares and validates the workflow; it does not claim that a live Testnet deployment or transaction was performed.
 
+### GitHub Community Achievement — Pull Shark
+
+- **Pull Shark (Bronze, ×2)** — GitHub recognition for merged pull requests. The achievement history shown on my profile includes [CredenceOrg/Credence-Backend #1481](https://github.com/CredenceOrg/Credence-Backend/pull/1481) and [StellarLend/Stellarlend-frontend #1632](https://github.com/StellarLend/Stellarlend-frontend/pull/1632).
+- This achievement recognises accepted contributions; the featured PR above remains the primary example of my recent Stellar/Soroban engineering work.
+
 ### Recently Completed Contributions — November 2026
 
 - **[drydocs/meridian #1482](https://github.com/drydocs/meridian/pull/1482)** — Implemented transaction idempotency keys across the Vercel API handlers and local Fastify server. The shared Redis-backed mechanism serializes concurrent requests, replays successful responses, detects key/body conflicts, and handles store failures. **Closed 30 November 2026; closes Issue [#1288](https://github.com/drydocs/meridian/issues/1288).**

@@ -7,6 +7,12 @@ C++ · Python · TypeScript · JavaScript · Rust
 
 I contribute to open-source projects through bug investigation, code changes, regression-test development, and CI troubleshooting. My work spans C++, Python, TypeScript, JavaScript, and Rust, with interests in backend systems, developer tooling, blockchain infrastructure, and AI/ML systems.
 
+### Latest Merged Contributions — Aura Vault Protocol (27 December 2026)
+
+- **[soterika/aura-vault-protocol #1762](https://github.com/soterika/aura-vault-protocol/pull/1762)** — Resolved nightly-build failures and frontend regressions. Repaired duplicated frontend components, transaction-modal dismissal and focus handling, onboarding behavior, connected-wallet balance handling, and privacy controls for Sentry data. Updated the nightly Soroban build configuration. TypeScript validation and the Next.js production build passed; 14 focused Vitest tests passed. **Merged 27 December 2026; closes Issue [#1741](https://github.com/soterika/aura-vault-protocol/issues/1741).**
+
+- **[soterika/aura-vault-protocol #1763](https://github.com/soterika/aura-vault-protocol/pull/1763)** — Fixed accrued-yield checkpoint handling by settling user yield against the prior share balance before balance changes, extending relevant persistent-storage TTLs, and adding regression coverage for direct, batch, emergency-withdrawal, and swap-related paths. **Merged 27 December 2026; closes Issue [#1728](https://github.com/soterika/aura-vault-protocol/issues/1728).** Awarded **200 Stellar Wave points** by Drips.
+
 ### Featured Merged Contribution — Stellar/Soroban (23 December 2026)
 
 - **[blocksmith-forge/blocksmith-forge-contracts #282](https://github.com/blocksmith-forge/blocksmith-forge-contracts/pull/282)** — Prepared the Stellar/Soroban Testnet deployment and interaction evidence workflow. Improved deployment and interaction scripts, safety checks, verification tooling, and regression tests. **Merged 23 December 2026.** This contribution prepares and validates the workflow; it does not claim that a live Testnet deployment or transaction was performed.
